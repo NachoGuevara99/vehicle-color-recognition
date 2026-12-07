@@ -1,0 +1,13 @@
+backbone,cabeza,lr,f1_val,mejor_epoca,epocas,seg
+DINOv2,lineal,0.003,0.8696,70,80,12
+DINOv2,lineal,0.001,0.8671,54,67,10
+DINOv2,lineal,0.0003,0.8524,61,74,11
+DINOv2,mlp,0.003,0.9081,76,80,16
+DINOv2,mlp,0.001,0.9108,69,80,22
+DINOv2,mlp,0.0003,0.9087,61,74,15
+CLIP,lineal,0.003,0.8754,22,35,5
+CLIP,lineal,0.001,0.8765,37,50,7
+CLIP,lineal,0.0003,0.8697,64,77,11
+CLIP,mlp,0.003,0.9315,71,80,16
+CLIP,mlp,0.001,0.9338,69,80,16
+CLIP,mlp,0.0003,0.924,57,70,14

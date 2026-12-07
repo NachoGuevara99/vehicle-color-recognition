@@ -1,0 +1,20 @@
+# Datasets are not redistributed (see README)
+Datasets/
+data/
+*.zip
+
+# Model weights and large outputs
+*.pt
+*.pth
+*.parquet
+*.mp4
+*.pptx
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
